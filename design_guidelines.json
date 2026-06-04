@@ -1,0 +1,133 @@
+{
+  "theme": "Dark",
+  "archetype": "5 (Luxury)",
+  "brand": {
+    "name": "GymSword",
+    "vibe": "Apple-level minimal luxury, premium fitness fashion, cinematic and moody"
+  },
+  "typography": {
+    "primary_font": "Outfit",
+    "secondary_font": "Manrope",
+    "scale": {
+      "h1": { "size": 36, "weight": "700", "tracking": -1, "lineHeight": 44 },
+      "h2": { "size": 28, "weight": "600", "tracking": -0.5, "lineHeight": 34 },
+      "h3": { "size": 22, "weight": "600", "tracking": 0, "lineHeight": 28 },
+      "body_large": { "size": 18, "weight": "400", "tracking": 0, "lineHeight": 26 },
+      "body": { "size": 16, "weight": "400", "tracking": 0.2, "lineHeight": 24 },
+      "caption": { "size": 12, "weight": "500", "tracking": 0.5, "lineHeight": 16, "textTransform": "uppercase" }
+    },
+    "guidelines": "Do not use Inter. Headings use Outfit for a clean, structural feel. Body uses Manrope for readability. Add uppercase wide-spaced captions for 'Apple-level' luxury overlines."
+  },
+  "colors": {
+    "background": {
+      "primary": "#050505",
+      "secondary": "#0F0F0F",
+      "tertiary": "#1A1A1A"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "#A1A1AA",
+      "muted": "#71717A"
+    },
+    "accent": {
+      "gold": "#C9A961",
+      "gold_muted": "rgba(201, 169, 97, 0.2)"
+    },
+    "border": {
+      "light": "#27272A",
+      "medium": "#3F3F46"
+    },
+    "status": {
+      "error": "#D03027",
+      "success": "#2C7A4B"
+    }
+  },
+  "spacing_and_layout": {
+    "screen_padding": 24,
+    "element_gap": 16,
+    "section_gap": 48,
+    "border_radius": {
+      "small": 4,
+      "medium": 8,
+      "large": 16,
+      "pill": 9999
+    },
+    "guidelines": "Generous spacing. Allow edge-to-edge product photography on detail screens. Use bottom sheets for filters. Negative space is a premium feature."
+  },
+  "components": {
+    "buttons": {
+      "primary": "Solid #FFFFFF background, #000000 text. No border radius (0px) or very subtle (4px) for high-end fashion look.",
+      "secondary": "Transparent background, 1px solid #3F3F46 border, #FFFFFF text.",
+      "accent": "Solid #C9A961 background, #000000 text."
+    },
+    "cards": {
+      "product": "No visible card background. Just the image, with text below it. Keep background transparent to blend with the app background.",
+      "category": "Dark overlay on category images with centered uppercase text and gold accent underline."
+    },
+    "inputs": {
+      "style": "Bottom border only (1px solid #3F3F46) for luxury feel, OR very subtle filled #0F0F0F with 4px radius. No thick borders."
+    },
+    "navigation": {
+      "bottom_tab": "Blur effect (if supported) or solid #0F0F0F with top border #27272A. Active icon #C9A961, inactive #71717A.",
+      "header": "Transparent on product/hero screens. Solid #050505 on standard screens."
+    }
+  },
+  "motion_and_interactions": {
+    "guidelines": "Smooth micro-interactions. Fade in product images. Subtle scale-down when pressing buttons (0.95). Spring animations for bottom sheets."
+  },
+  "media": {
+    "image_urls": [
+      {
+        "url": "https://images.unsplash.com/photo-1609377375724-8fadc82cd50e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwxfHxmaXRuZXNzJTIwbW9kZWwlMjBibGFjayUyMGFjdGl2ZXdlYXJ8ZW58MHx8fHwxNzgwNTU5MjYyfDA&ixlib=rb-4.1.0&q=85",
+        "category": "hero",
+        "description": "Topless man in black pants, great for intense male fitness category or splash background with dark overlay."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1776152615222-919857a3e6b1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwyfHxmaXRuZXNzJTIwbW9kZWwlMjBibGFjayUyMGFjdGl2ZXdlYXJ8ZW58MHx8fHwxNzgwNTU5MjYyfDA&ixlib=rb-4.1.0&q=85",
+        "category": "hero",
+        "description": "Woman in athletic wear against stone wall. Good for female new arrivals."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1776152615755-8fc00c81a4ee?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHw0fHxmaXRuZXNzJTIwbW9kZWwlMjBibGFjayUyMGFjdGl2ZXdlYXJ8ZW58MHx8fHwxNzgwNTU5MjYyfDA&ixlib=rb-4.1.0&q=85",
+        "category": "product_leggings",
+        "description": "Young woman in workout clothes outdoor gym."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1584863495140-a320b13a11a8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwyfHxwcmVtaXVtJTIwbGVnZ2luZ3MlMjBmaXRuZXNzfGVufDB8fHx8MTc4MDU1OTI2Mnww&ixlib=rb-4.1.0&q=85",
+        "category": "product_leggings",
+        "description": "Woman in black sports bra and black leggings doing yoga."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1627225925683-1da7021732ea?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHwzfHxvdmVyc2l6ZWQlMjB0c2hpcnQlMjBsdXh1cnl8ZW58MHx8fHwxNzgwNTU5MjYyfDA&ixlib=rb-4.1.0&q=85",
+        "category": "product_tshirt",
+        "description": "Man in black crew neck t-shirt. Premium oversized look."
+      },
+      {
+        "url": "https://images.pexels.com/photos/9558567/pexels-photo-9558567.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "product_tshirt",
+        "description": "Front view of woman wearing black t-shirt."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1627225793904-a2f900a6e4cf?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTF8MHwxfHNlYXJjaHw0fHxvdmVyc2l6ZWQlMjB0c2hpcnQlMjBsdXh1cnl8ZW58MHx8fHwxNzgwNTU5MjYyfDA&ixlib=rb-4.1.0&q=85",
+        "category": "product_tshirt",
+        "description": "Man in white crew neck t-shirt."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1604263710021-2ac5cd439907?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODh8MHwxfHNlYXJjaHwyfHxnb2xkJTIwYWNjZW50JTIwYWJzdHJhY3QlMjBkYXJrfGVufDB8fHx8MTc4MDU1OTI2Mnww&ixlib=rb-4.1.0&q=85",
+        "category": "splash_background",
+        "description": "Black and gold floral/abstract pattern for splash or premium banners."
+      }
+    ],
+    "guidelines": "Use edge-to-edge images on the product detail page with gradient overlays at the top and bottom to ensure text readability. Splash screen must use dark background with gold accent abstract."
+  },
+  "instructions_to_main_agent": [
+    "This is a React Native app. Apply styling via StyleSheet or NativeWind (if used). Do not use HTML/CSS directly.",
+    "Use Outfit for Headings and Manrope for Body text. If custom fonts can't be loaded, fallback to Helvetica/SF Pro.",
+    "For product cards, avoid putting the image in a visible card container. Let the image bleed to the edges of its container, with text directly beneath it on the dark background.",
+    "Ensure the gold accent (#C9A961) is used sparingly for primary actions like 'Add to Cart', active tab icons, or price tags.",
+    "Use Phosphor Icons or Lucide Icons for thin, premium icon styles.",
+    "Include data-testid on all interactive and key informational elements (e.g. data-testid='login-button').",
+    "Use bottom sheets for Filters, Cart summary, and Sort options.",
+    "Implement horizontal scroll views with hidden scroll indicators for categories and featured collections."
+  ]
+}
